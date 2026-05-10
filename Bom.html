@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BOM Objects Demo</title>
+
+    <script>
+        function showWindowInfo() {
+            alert("Window Width: " + window.innerWidth +
+                  "\nWindow Height: " + window.innerHeight);
+        }
+
+        function showHistoryInfo() {
+            alert("Number of pages in History: " + history.length);
+        }
+
+        function goBackPage() {
+            history.back();
+        }
+
+        function showNavigatorInfo() {
+            document.getElementById("navigatorInfo").innerHTML =
+                "<h3>Navigator Information</h3>" +
+                "Browser Name: " + navigator.appName + "<br>" +
+                "Browser Version: " + navigator.appVersion + "<br>" +
+                "Platform: " + navigator.platform + "<br>" +
+                "Language: " + navigator.language;
+        }
+
+        function showScreenInfo() {
+            document.getElementById("screenInfo").innerHTML =
+                "<h3>Screen Information</h3>" +
+                "Screen Width: " + screen.width + "<br>" +
+                "Screen Height: " + screen.height + "<br>" +
+                "Color Depth: " + screen.colorDepth;
+        }
+    </script>
+</head>
+
+<body>
+
+    <h1>BOM Objects Demonstration</h1>
+
+    <!-- Window Object -->
+    <button onclick="showWindowInfo()">
+        Show Window Information
+    </button>
+
+    <br><br>
+
+    <!-- History Object -->
+    <button onclick="showHistoryInfo()">
+        Show History Information
+    </button>
+
+    <button onclick="goBackPage()">
+        Go Back
+    </button>
+
+    <br><br>
+
+    <!-- Navigator Object -->
+    <button onclick="showNavigatorInfo()">
+        Show Navigator Information
+    </button>
+
+    <div id="navigatorInfo"></div>
+
+    <br>
+
+    <!-- Screen Object -->
+    <button onclick="showScreenInfo()">
+        Show Screen Information
+    </button>
+
+    <div id="screenInfo"></div>
+
+</body>
+</html>
